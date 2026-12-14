@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Fill · Practice application</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef2ec;color:#122f2b;font:16px system-ui}
+main{margin:5vh auto;width:min(92%,640px);background:white;padding:clamp(20px,5vw,46px);border-radius:24px;box-shadow:0 15px 50px #122f2b12}
+header{display:flex;justify-content:space-between;align-items:center;color:#116451;font-weight:750}
+small{background:#ddf8db;border-radius:20px;padding:6px 12px}
+h1{font-size:clamp(26px,5vw,38px);letter-spacing:-1.3px;margin-bottom:6px}
+p{margin:0 0 28px;color:#526c66}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+label{font-size:14px;font-weight:600}
+input,textarea,select{display:block;border:1px solid #b6c9c4;padding:12px;border-radius:8px;font:16px system-ui;width:100%;margin-top:6px;color:inherit;background:white}
+:focus{outline:2px solid #26a783}
+.wide,button,output{grid-column:1/-1}
+button{background:#11594c;color:white;border:none;font:bold 16px system-ui;border-radius:10px;padding:14px;cursor:pointer}
+</style>
+<main><header>◩ &nbsp;ONE FILL <small>Offline demo</small></header>
+<h1>AI engineering fellowship</h1><p>Practice with fictional details. Nothing leaves this page.</p>
+<form onsubmit="event.preventDefault();this.querySelector('output').value='Practice complete. No application was sent.'">
+<label>Full name<input required></label><label>Email address<input type="email" required></label>
+<label>Field of study<input></label><label>Graduation year<select><option value="">Choose year</option><option>2026</option><option>2027</option><option>2028</option></select></label>
+<label class="wide">Technical skills<textarea rows="2"></textarea></label>
+<label class="wide">Preferred programming language<input required></label>
+<button>Finish practice →</button><output></output>
+</form></main></html>
